@@ -284,7 +284,6 @@ export default function AdminDashboard() {
     return (
       <main className="login-screen">
         <form className="login-card" onSubmit={signIn}>
-          <div className="brand-mark">AU</div>
           <p className="eyebrow">AFRICA UNITED FOR DISCIPLESHIP & MISSIONS</p>
           <h1>Admin portal</h1>
           <p className="muted">Sign in with your AUDMissions administrator account.</p>
@@ -305,7 +304,17 @@ export default function AdminDashboard() {
   return (
     <main className="dashboard">
       <aside className="sidebar">
-        <div className="brand-row"><span className="brand-mark small">AU</span><div><strong>AUDMISSIONS</strong><small>ADMIN CONSOLE</small></div></div>
+        <div className="brand-row">
+  <img
+    className="sidebar-logo"
+    src="/audmissions-app-logo.png"
+    alt="AUDMissions logo"
+  />
+  <div>
+    <strong>AUDMISSIONS</strong>
+    <small>ADMIN CONSOLE</small>
+  </div>
+</div>
         <p className="nav-label">WORKSPACE</p>
         <div className="nav-active">▦ &nbsp; Overview</div>
         <div className="nav-item">▤ &nbsp; Media library</div>
